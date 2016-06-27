@@ -2,4 +2,6 @@ Arduino Compatibile Compiler for LabVIEW is little confusing name. This is trans
 
 Here you can see process of transcription and compile for your program. You have also possibility to implement your own functions to extend functionality with new arduino libraries.
 
+![transcription process](https://github.com/LubomirJagos/LabVIEW-for-Arduino-Libraries-Packages/blob/master/wikiPictures/transcript%20process.png)
+
 As with any transcription done by machine, there are some lost on program efficiency due using language with different approach to write program and different language into which is program transcript. Although correctly write program running fine.
