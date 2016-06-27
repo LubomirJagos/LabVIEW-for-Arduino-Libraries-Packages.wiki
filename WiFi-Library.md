@@ -24,3 +24,5 @@ And this is what is base station doing.
 Base station itself has HTML interface, so you can connect to it and change value.
 
 ![wifi demo html ui](https://github.com/LubomirJagos/LabVIEW-for-Arduino-Libraries-Packages/blob/master/wikiPictures/wifi%20base%20station%20html%20ui.png)
+
+All of this is running on the MCU without any pc connection. I just wanted to create more complex demo than blinking with LED something more useful. And because everybody nowadays want to play with IoT will start with basic web server and receiving and processing data I made this, so you could copy it and modify to suit you.
