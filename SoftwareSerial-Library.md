@@ -3,7 +3,7 @@ I own GSM module and I wanted to interface it with arduino to be able send/recei
 
 There are three pointers to SoftwareSerial class in global definitions. When user use create VI, new SoftwareSerial is created and pointer is store. Maybe it's not the most optimal solution (I bet so) but it's running for now :)
 
-To demonstrate that this is running I put together small demo with mentioned GSM module. Module contains SIM900 module from Qualcom. 
+To demonstrate that this is running I put together small demo with mentioned GSM module. Module contains SIM900 module from SIMCom. 
 ![gsm demo](https://github.com/LubomirJagos/LabVIEW-for-Arduino-Libraries-Packages/blob/master/wikiPictures/softwareserial%20gsm%20demo.JPG)
 
 Demo is running simple program which create corresponding softwareserial to GSM module and using AT commands send SMS to chosen number.
